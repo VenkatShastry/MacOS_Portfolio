@@ -3,4 +3,5 @@ import Welcome from "#components/welcome"
 import Dock from "#components/Dock"
 import WindowControls from "#components/WindowControls";
 
+
 export { NavBar, Welcome, Dock, WindowControls };
